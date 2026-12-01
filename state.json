@@ -26,12 +26,12 @@
   "shopatsc-digital": {
     "last_alerted_fingerprint": "IN_STOCK|https://shopatsc.com/products/playstation-5-digital-edition",
     "status": "OUT_OF_STOCK",
-    "url": "https://shopatsc.com/products/playstation-5-digital-edition"
+    "url": "https://shopatsc.com/password"
   },
   "shopatsc-disc": {
     "last_alerted_fingerprint": "IN_STOCK|https://shopatsc.com/products/playstation-5-standard-edition",
     "status": "OUT_OF_STOCK",
-    "url": "https://shopatsc.com/products/playstation-5-standard-edition"
+    "url": "https://shopatsc.com/password"
   },
   "vijaysales-digital": {
     "status": "OUT_OF_STOCK",
